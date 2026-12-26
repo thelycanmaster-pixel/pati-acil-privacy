@@ -1,0 +1,11 @@
+{
+  "supporters": [
+    "LycanStudios Ekibi"
+  ],
+  "pets": [
+    { "owner": "LycanStudios", "petName": "Turşu", "species": "tekir", "variant": 0, "note": "Stüdyomuzun maskotu!" },
+    { "owner": "Z.Ecem", "petName": "Marin", "species": "british_longhair", "variant": 1, "note": "Mavi gözlü Beyaz güzellik." },
+    { "owner": "Ece", "petName": "Karamel", "species": "cat", "variant": 0, "note": "Minik Kızım" },
+    { "owner": "Beyza", "petName": "Emir", "species": "pug", "variant": 1, "note": "Çok Uslu Sadece Uyku Problemi Var" }
+  ]
+}
